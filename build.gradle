@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.reto'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+dependencies {
+    testImplementation 'net.serenity-bdd:serenity-cucumber:4.2.19'
+    testImplementation 'net.serenity-bdd:serenity-screenplay:4.2.19'
+    testImplementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.2.19'
+    testImplementation 'io.cucumber:cucumber-java:7.14.0'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+test {
+    useJUnit()
+    systemProperty "file.encoding", "UTF-8"
+    testLogging {
+        events "passed", "skipped", "failed"
+        exceptionFormat "full"
+    }
+}

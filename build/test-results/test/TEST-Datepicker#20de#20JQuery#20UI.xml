@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Datepicker de JQuery UI" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-08-13T05:53:11" hostname="DESKTOP-LIUPAD9" time="12.313">
+  <properties/>
+  <testcase name="Reserva de una cita seleccionando una fecha en el calendario" classname="Datepicker de JQuery UI" time="5.866"/>
+  <testcase name="Selección de una fecha específica en un mes diferente" classname="Datepicker de JQuery UI" time="3.743"/>
+  <testcase name="Validación de campo bloqueado (comportamiento esperado)" classname="Datepicker de JQuery UI" time="2.704"/>
+  <system-out><![CDATA[
+@escenario1
+Scenario: Reserva de una cita seleccionando una fecha en el calendario ?[90m# src/test/resources/features/datepicker.feature:10?[0m
+  ?[32mGiven ?[0m?[32mque abro la página del Datepicker?[0m                              ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.queAbroLaPaginaDelDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mcambio al iframe del demo?[0m                                       ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.cambioAlIframeDelDemo()?[0m
+  ?[32mAnd ?[0m?[32mabro el calendario?[0m                                               ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.abroElCalendario()?[0m
+  ?[32mAnd ?[0m?[32mselecciono el día ?[0m?[32m?[1m15?[0m?[32m del mes actual?[0m                              ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.seleccionoElDiaDelMesActual(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe ser ?[0m?[32m?[1m"08/15/2025"?[0m                     ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeSer(java.lang.String)?[0m
+
+@escenario2
+Scenario: Selección de una fecha específica en un mes diferente ?[90m# src/test/resources/features/datepicker.feature:17?[0m
+  ?[32mGiven ?[0m?[32mque abro la página del Datepicker?[0m                       ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.queAbroLaPaginaDelDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mcambio al iframe del demo?[0m                                ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.cambioAlIframeDelDemo()?[0m
+  ?[32mAnd ?[0m?[32mabro el calendario?[0m                                        ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.abroElCalendario()?[0m
+  ?[32mAnd ?[0m?[32mnavego al próximo mes?[0m                                     ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.navegoAlProximoMes()?[0m
+  ?[32mAnd ?[0m?[32mselecciono el día ?[0m?[32m?[1m10?[0m?[32m del mes actual?[0m                       ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.seleccionoElDiaDelMesActual(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe ser ?[0m?[32m?[1m"09/10/2025"?[0m              ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeSer(java.lang.String)?[0m
+
+@escenario3
+Scenario: Validación de campo bloqueado (comportamiento esperado)                                ?[90m# src/test/resources/features/datepicker.feature:28?[0m
+  ?[32mGiven ?[0m?[32mque abro la página del Datepicker?[0m                                                        ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.queAbroLaPaginaDelDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mcambio al iframe del demo?[0m                                                                 ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.cambioAlIframeDelDemo()?[0m
+  ?[32mAnd ?[0m?[32mintento ingresar manualmente la fecha ?[0m?[32m?[1m"TEXTO INVALIDO"?[0m                                     ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.intentoIngresarManualmenteLaFecha(java.lang.String)?[0m
+  ?[32mThen ?[0m?[32mdebo ver que el campo no queda con el valor manual ?[0m?[32m?[1m"TEXTO INVALIDO"?[0m?[32m y luego selecciono ?[0m?[32m?[1m20?[0m ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.deboVerQueElCampoNoQuedaConElValorManualYLuegoSelecciono(java.lang.String,java.lang.Integer)?[0m
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

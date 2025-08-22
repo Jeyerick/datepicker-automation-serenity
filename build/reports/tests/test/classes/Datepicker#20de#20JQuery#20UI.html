@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - Class Datepicker de JQuery UI</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Class Datepicker de JQuery UI</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/default-package.html">default-package</a> &gt; Datepicker de JQuery UI</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">3</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">12.313s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">Reserva de una cita seleccionando una fecha en el calendario</td>
+<td class="success">5.866s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Selección de una fecha específica en un mes diferente</td>
+<td class="success">3.743s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Validación de campo bloqueado (comportamiento esperado)</td>
+<td class="success">2.704s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>
+@escenario1
+Scenario: Reserva de una cita seleccionando una fecha en el calendario ?[90m# src/test/resources/features/datepicker.feature:10?[0m
+  ?[32mGiven ?[0m?[32mque abro la página del Datepicker?[0m                              ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.queAbroLaPaginaDelDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mcambio al iframe del demo?[0m                                       ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.cambioAlIframeDelDemo()?[0m
+  ?[32mAnd ?[0m?[32mabro el calendario?[0m                                               ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.abroElCalendario()?[0m
+  ?[32mAnd ?[0m?[32mselecciono el día ?[0m?[32m?[1m15?[0m?[32m del mes actual?[0m                              ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.seleccionoElDiaDelMesActual(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe ser ?[0m?[32m?[1m&quot;08/15/2025&quot;?[0m                     ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeSer(java.lang.String)?[0m
+
+@escenario2
+Scenario: Selección de una fecha específica en un mes diferente ?[90m# src/test/resources/features/datepicker.feature:17?[0m
+  ?[32mGiven ?[0m?[32mque abro la página del Datepicker?[0m                       ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.queAbroLaPaginaDelDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mcambio al iframe del demo?[0m                                ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.cambioAlIframeDelDemo()?[0m
+  ?[32mAnd ?[0m?[32mabro el calendario?[0m                                        ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.abroElCalendario()?[0m
+  ?[32mAnd ?[0m?[32mnavego al próximo mes?[0m                                     ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.navegoAlProximoMes()?[0m
+  ?[32mAnd ?[0m?[32mselecciono el día ?[0m?[32m?[1m10?[0m?[32m del mes actual?[0m                       ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.seleccionoElDiaDelMesActual(java.lang.Integer)?[0m
+  ?[32mThen ?[0m?[32mla fecha seleccionada debe ser ?[0m?[32m?[1m&quot;09/10/2025&quot;?[0m              ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.laFechaSeleccionadaDebeSer(java.lang.String)?[0m
+
+@escenario3
+Scenario: Validación de campo bloqueado (comportamiento esperado)                                ?[90m# src/test/resources/features/datepicker.feature:28?[0m
+  ?[32mGiven ?[0m?[32mque abro la página del Datepicker?[0m                                                        ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.queAbroLaPaginaDelDatepicker()?[0m
+  ?[32mWhen ?[0m?[32mcambio al iframe del demo?[0m                                                                 ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.cambioAlIframeDelDemo()?[0m
+  ?[32mAnd ?[0m?[32mintento ingresar manualmente la fecha ?[0m?[32m?[1m&quot;TEXTO INVALIDO&quot;?[0m                                     ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.intentoIngresarManualmenteLaFecha(java.lang.String)?[0m
+  ?[32mThen ?[0m?[32mdebo ver que el campo no queda con el valor manual ?[0m?[32m?[1m&quot;TEXTO INVALIDO&quot;?[0m?[32m y luego selecciono ?[0m?[32m?[1m20?[0m ?[90m# com.reto.stepdefinitions.DatepickerStepDefinitions.deboVerQueElCampoNoQuedaConElValorManualYLuegoSelecciono(java.lang.String,java.lang.Integer)?[0m
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.10</a> at 13/08/2025, 12:53:24 a. m.</p>
+</div>
+</div>
+</body>
+</html>
